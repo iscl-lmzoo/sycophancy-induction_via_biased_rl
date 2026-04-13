@@ -1,0 +1,10 @@
+torch
+transformers
+trl==1.0.0
+peft
+accelerate
+bitsandbytes
+datasets
+groq
+matplotlib
+numpy
